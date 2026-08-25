@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #cec8c8;
+    color: #1e5bb8; /* Azul más claro */
+}
+
+/* ===== BARRA DE NAVEGACIÓN ===== */
+.navbar {
+    background-color: #1e5bb8; /* Azul más claro */
+    color: #fff;
+    padding: 18px 30px;
+}
+
+.navbar h1 {
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.navbar .menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    font-size: 14px;
+}
+
+.navbar .menu li {
+    cursor: pointer;
+    opacity: 0.9;
+}
+
+.navbar .menu li:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.contenedor {
+    display: flex;
+    gap: 25px;
+    padding: 30px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+/* ===== FORMULARIO ===== */
+.panel-formulario {
+    background-color: #fff;
+    flex: 1;
+    min-width: 320px;
+    max-width: 400px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+}
+
+.panel-formulario .titulo,
+.panel-tabla .titulo {
+    background-color: #1e5bb8; /* Azul más claro */
+    color: #fff;
+    padding: 14px 20px;
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.panel-formulario form {
+    padding: 20px;
+}
+
+.campo {
+    margin-bottom: 15px;
+}
+
+.campo label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 5px;
+    color: #444;
+}
+
+.campo input {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid #ccc;
+    border-radius: 2px;
+    font-size: 14px;
+}
+
+.campo input:focus {
+    outline: none;
+    border-color: #1e5bb8; /* Azul más claro */
+}
+
+.fila-doble {
+    display: flex;
+    gap: 15px;
+}
+
+.fila-doble .campo {
+    flex: 1;
+}
+
+.btn-guardar {
+    background-color: #1e5bb8; /* Azul más claro */
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 2px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-guardar:hover {
+    background-color: #164692; /* Un tono un poco más oscuro para el hover */
+}
+
+/* ===== TABLA ===== */
+.panel-tabla {
+    background-color: #fff;
+    flex: 2;
+    min-width: 500px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead tr {
+    background-color: #1e5bb8; /* Azul más claro */
+    color: #fff;
+}
+
+thead th {
+    text-align: left;
+    padding: 12px 15px;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+tbody td {
+    padding: 12px 15px;
+    font-size: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+tbody tr:hover {
+    background-color: #f7f7f7;
+}
+
+.acciones {
+    display: flex;
+    gap: 6px;
+}
+
+.btn-accion {
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 3px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.btn-editar {
+    background-color: #3ba55d;
+}
+
+.btn-editar:hover {
+    background-color: #2f8a4b;
+}
+
+.btn-eliminar {
+    background-color: #d9534f;
+}
+
+.btn-eliminar:hover {
+    background-color: #c9302c;
+}
+
+/* ===== PAGINACIÓN ===== */
+.paginacion {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    padding: 18px;
+    flex-wrap: wrap;
+}
+
+.paginacion a,
+.paginacion span {
+    min-width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1e5bb8;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 13px;
+    padding: 0 6px;
+}
+
+.paginacion a:hover {
+    background-color: #164692;
+}
+
+.paginacion .activa {
+    background-color: #3ba55d;
+}
+
+.sin-registros {
+    padding: 20px;
+    text-align: center;
+    color: #888;
+}
